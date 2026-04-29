@@ -1,0 +1,17 @@
+# Backend
+backend/target/
+*.class
+*.jar
+*.war
+
+# Frontend
+frontend/node_modules/
+frontend/build/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+
+# Secrets
+backend/src/main/resources/application.properties
